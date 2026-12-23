@@ -1,0 +1,11 @@
+# Ignore everything
+*
+# But keep folders so git can look inside
+!*/
+# Keep source code
+!*.cpp
+# Keep these files
+!.gitignore
+!README.md
+# Ignore VS Code settings
+.vscode/
